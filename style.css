@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+ 
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    padding: 20px;
+}
+
+.container{
+    background-color: #2c3e50;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    width: 600px;
+    transition: all 0.4s ease;
+    overflow: hidden;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+h1{
+    color: white;
+    font-size: 24px;
+}
+#mode{
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: none;
+    background-color: #34495e;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+#display{
+    width: 100%;
+    height: 70px;
+    margin-bottom: 20px;
+    padding: 15px;
+    font-size: 28px;
+    text-align: right;
+    border: none;
+    border-radius: 10px;
+    background-color: #ecf0f1;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+.calculator-body{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    flex: 1;
+}
+#basic-buttons {
+    grid-column: 1 / -1;
+}
+#scientific-buttons {
+    grid-column: 2;
+}
+.scientific{
+    grid-template-columns: repeat(2, 1fr);
+}
+
+button{
+    padding: 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #34495e;
+    color: white;
+    transition: all 0.2s;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.2);
+}
+button:hover{
+    background-color: #4a6580;
+    transform: translateY(-2px);
+}
+button:active{
+    background-color: #2c3e50;
+    transform: translateY(0);
+}
+.hidden{
+    display: none;
+}
+/* Operator Buttons */
+button:nth-child(1),
+button:nth-child(2){
+    background-color: #c0392b;
+}
+/* scientific mode buttons */
+.scientific button{
+    background-color: #16a085;
+    font-size: 16px;
+}
+.scientific button:hover{
+    background-color: #1abc9c;
+}

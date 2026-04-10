@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator App</title>
+    <link rel="stylesheet" href="style.css">
+        <link rel="icon" href="favicon.png" type="image/png">
+
+</head>
+<body>
+    <div class="container" id="container">
+        <div class="header">
+            <h1>Calculator</h1>
+             <select name="" id="mode" onchange="toggleMode()">
+                <option value="basic">Basic</option>
+                <option value="scientific">Scientific</option>
+             </select>
+        </div>
+         <input type="text" class="" id="display" autofocus>
+
+         <div class="calculator-body">
+             <div id="basic-buttons" class="buttons">
+                <button onclick="clearDisplay()">C</button>
+                <button onclick="backspace()">⌫</button>
+                <button onclick="insertAtCursor('%')">%</button>
+                <button onclick="insertAtCursor('/')">÷</button>
+                <button onclick="insertAtCursor('7')">7</button>
+                <button onclick="insertAtCursor('8')">8</button>
+                <button onclick="insertAtCursor('9')">9</button>
+                <button onclick="insertAtCursor('*')">x</button>
+                <button onclick="insertAtCursor('4')">4</button>
+                <button onclick="insertAtCursor('5')">5</button>
+                <button onclick="insertAtCursor('6')">6</button>
+                <button onclick="insertAtCursor('-')">-</button>
+                <button onclick="insertAtCursor('1')">1</button>
+                <button onclick="insertAtCursor('2')">2</button>
+                <button onclick="insertAtCursor('3')">3</button>
+                <button onclick="insertAtCursor('+')">+</button>
+                <button onclick="insertAtCursor('0')">0</button>
+                <button onclick="insertAtCursor('.')">.</button>
+                <button onclick="calculate()" style="grid-column:span 2">=</button>
+             </div>
+              <div id="scientific-buttons" class="buttons scientific hidden">
+                <button onclick="insertAtCursor('Math.sin(')">sin</button>
+                <button onclick="insertAtCursor('Math.cos(')">cos</button>
+                <button onclick="insertAtCursor('Math.tan(')">tan</button>
+                <button onclick="insertAtCursor('Math.log10(')">log</button>
+                <button onclick="insertAtCursor('Math.sqrt(')">√</button>
+                <button onclick="insertAtCursor('nthRoot(')"><sup>n</sup>√</button>
+                <button onclick="insertAtCursor('Math.pow(')">x<sup>y</sup></button>
+                <button onclick="insertAtCursor('Math.exp(')">exp</button>
+                <button onclick="insertAtCursor('(')">(</button>
+                <button onclick="insertAtCursor(')')">)</button>
+                <button onclick="insertAtCursor('Math.PI')">π</button>
+                <button onclick="insertAtCursor('Math.E')">e</button>
+                <button onclick="insertAtCursor('factorial(')">x!</button>
+
+              </div>
+         </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
